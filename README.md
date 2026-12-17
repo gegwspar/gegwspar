@@ -1,16 +1,51 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**gegwspar/gegwspar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Geovanna Gaspar Ribeiro
+### Estudante de Ciência da Computação | Em transição para SOC / Blue Team
+Triagem de alertas · Análise de phishing · Análise de ataques web · Redes
 
-Here are some ideas to get you started:
+![SOC](https://img.shields.io/badge/SOC-Blue%20Team-blue?style=flat-square)
+![LetsDefend](https://img.shields.io/badge/LetsDefend-SOC%20Analyst-1f6feb?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Debian-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## Sobre mim
+
+Estudante de Bacharelado em Ciência da Computação na UNEMAT e profissional de suporte técnico N1 em uma provedora de internet, onde atendo cerca de 30 clientes por dia, faço ativação e configuração de ONUs/modems em OLT (Huawei e Furukawa) e diagnóstico de problemas de rede. Estou construindo minha base em segurança defensiva com foco em SOC, praticando triagem e investigação de alertas em laboratórios.
+
+## O que eu faço / estudo
+
+- Triagem e investigação de alertas de segurança (LetsDefend)
+- Análise de e-mails de phishing (cabeçalhos, anexos, URLs e IOCs)
+- Análise de ataques web: SQL Injection, XSS, LFI, IDOR, command injection e web shell em logs
+- Redes: PPPoE, VLAN, MTU, TR-069, OLT/ONU e fibra óptica
+- Linux (Debian): terminal, permissões, processos, usuários, redes
+- Redação de relatórios curtos de incidente com IOCs
+
+## Projetos
+
+- **Home SOC Lab** *(em andamento)*: laboratório com VMs, SIEM, Sysmon e Kali para simular ataques e documentar a detecção. 
+- **Casos de investigação (LetsDefend)**: relatórios de análise de alertas de phishing e ataques web, com IOCs e conclusão. 
+- **[Banco de dados de gerenciamento de incidentes (MySQL)](https://github.com/gegwspar/introduction-to-databases/tree/team-02/teams/Teams-UNEMAT/team-02)**: modelagem e implementação de um banco relacional com 7 tabelas, consultas com JOINs e subconsultas, views, procedures e transações. Inclui um trigger que registra automaticamente o histórico sempre que o status de um incidente muda.
+
+## Ferramentas e tecnologias
+
+LetsDefend · SIEM · Wireshark · Linux (Debian) · Redes (OSI, protocolos, PPPoE, VLAN) · Huawei · Windows Server
+
+## Estudos e certificações
+
+- SOC Analyst Learning Path — LetsDefend *(em andamento)*
+- Cybersecurity for Students — LetsDefend *(em andamento)*
+- Microsoft SC-900 (Security, Compliance and Identity Fundamentals) *(em preparação)*
+- [Fibra Óptica — Interfibras (2026)](https://interfibras.evoluase.com/certificado/ae27e1f8-7890-47f8-b159-b64d96d84b0b)
+- [Redes — Interfibras (2026)](https://interfibras.evoluase.com/certificado/d9edd2f1-5dfd-4f39-8fb5-10229996ff85)
+  
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/gegwspar](https://www.linkedin.com/in/gegwspar)
+- E-mail: geovannagasparr25@gmail.com
