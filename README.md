@@ -39,7 +39,7 @@ LetsDefend · SIEM · Wireshark · Linux (Debian) · Redes (OSI, protocolos, PPP
 ## Estudos e certificações
 
 - SOC Analyst Learning Path — LetsDefend *(em andamento)*
-- Cybersecurity for Students — LetsDefend *(em andamento)*
+- [![Cybersecurity for Students - LetsDefend](https://app-ld-img.s3.amazonaws.com/badge/student-badge-34f9d1de-f4a6-410d-832b-8a2cac5621e8.png)](https://app.letsdefend.io/my-rewards/detail/04cdf08a-1494-4135-8e4c-b8e971c07fdb)
 - Microsoft SC-900 (Security, Compliance and Identity Fundamentals) *(em preparação)*
 - [Fibra Óptica — Interfibras (2026)](https://interfibras.evoluase.com/certificado/ae27e1f8-7890-47f8-b159-b64d96d84b0b)
 - [Redes — Interfibras (2026)](https://interfibras.evoluase.com/certificado/d9edd2f1-5dfd-4f39-8fb5-10229996ff85)
