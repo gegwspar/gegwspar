@@ -1,8 +1,8 @@
 <div align="center">
 
 # Geovanna Gaspar Ribeiro
-### Estudante de Ciência da Computação | Em transição para SOC / Blue Team
-Triagem de alertas · Análise de phishing · Análise de ataques web · Redes
+### Estudante de Ciência da Computação | Segurança Defensiva (SOC / Blue Team) e Operações de Rede (NOC)
+Triagem de alertas · Análise de phishing · Análise de ataques web · Redes · Monitoramento e diagnóstico de rede
 
 ![SOC](https://img.shields.io/badge/SOC-Blue%20Team-blue?style=flat-square)
 ![LetsDefend](https://img.shields.io/badge/LetsDefend-SOC%20Analyst-1f6feb?style=flat-square)
@@ -15,7 +15,7 @@ Triagem de alertas · Análise de phishing · Análise de ataques web · Redes
 
 ## Sobre mim
 
-Estudante de Bacharelado em Ciência da Computação na UNEMAT e profissional de suporte técnico N1 em uma provedora de internet, onde atendo cerca de 30 clientes por dia, faço ativação e configuração de ONUs/modems em OLT (Huawei e Furukawa) e diagnóstico de problemas de rede. Estou construindo minha base em segurança defensiva com foco em SOC, praticando triagem e investigação de alertas em laboratórios.
+Estudante de Bacharelado em Ciência da Computação na UNEMAT e profissional de suporte técnico N1 em uma provedora de internet, onde atendo cerca de 30 clientes por dia, faço ativação e configuração de ONUs/modems em OLT (Huawei e Furukawa) e diagnóstico de problemas de rede. Tenho interesse em atuar com monitoramento e operações de rede (NOC) e segurança defensiva (SOC), áreas que se complementam: estou construindo minha base em triagem e investigação de alertas em plataformas como o LetsDefend, junto com a experiência prática em infraestrutura de rede.
 
 ## O que eu faço / estudo
 
