@@ -29,7 +29,7 @@ Estudante de Bacharelado em Ciência da Computação na UNEMAT e profissional de
 ## Projetos
 
 - **Home SOC Lab** *(em andamento)*: laboratório com VMs, SIEM, Sysmon e Kali para simular ataques e documentar a detecção. 
-- **Casos de investigação (LetsDefend)**: relatórios de análise de alertas de phishing e ataques web, com IOCs e conclusão. 
+- **[Casos de investigação (LetsDefend)](https://github.com/gegwspar/soc-case-reports/blob/main/README.md)**: relatórios de análise de alertas de phishing e ataques web, com IOCs e conclusão. 
 - **[Banco de dados de gerenciamento de incidentes (MySQL)](https://github.com/gegwspar/introduction-to-databases/tree/team-02/teams/Teams-UNEMAT/team-02)**: modelagem e implementação de um banco relacional com 7 tabelas, consultas com JOINs e subconsultas, views, procedures e transações. Inclui um trigger que registra automaticamente o histórico sempre que o status de um incidente muda.
 
 ## Ferramentas e tecnologias
